@@ -7,7 +7,7 @@ Based on [publish extension page](https://code.visualstudio.com/api/working-with
 * Create a branch named `release/v<version>` e.g. `release/v0.3.0`
 * Update `CHANGELOG.md`
 * Update version in `package.json`
-* Test the extension using launch in VS Code
+* Test the extension using launch in VS Code and build `vsce package`
 * Create PR named `release/v<version>` e.g. `release/v0.3.0` and merge to `main` branch (**don't delete the release branch yet**)
 * Pull main and create a signed tag e.g. `git tag -s v0.3.0 -m "Release version 0.3.0"`
 * Push the signed release tag: `git push origin v0.3.0`
