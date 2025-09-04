@@ -1,5 +1,7 @@
 Welcome to the ZodArt Snippets wiki!
 
+Based on [publish extension page](https://code.visualstudio.com/api/working-with-extensions/publishing-extension)
+
 # Release steps
 
 * Create a branch named `release/v<version>` e.g. `release/v0.3.0`
